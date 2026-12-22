@@ -6,7 +6,7 @@ Lightweight native Win32 GUI for Windows Feature Control management and early pr
 A GUI utility for managing Windows Feature Control configurations (similar to ViVeTool) and logging process calls to `RtlQueryFeatureConfiguration`.
 
 ## Technical Specifications
-* **Executable size:** 48,128 bytes (~48 KB).
+* **Executable size:** ~50 KB.
 * **Dependencies:** None (native code without third-party libraries or runtimes).
 * **Distribution:** Standalone `.exe` and an optional `FeatureInventory.txt` dictionary file (~290 KB).
 
