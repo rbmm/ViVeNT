@@ -11,9 +11,9 @@ A GUI utility for managing Windows Feature Control configurations (similar to Vi
 * **Distribution:** Standalone `.exe` and an optional `FeatureInventory.txt` dictionary file (~290 KB).
 
 ## Source Code
-All source files are available in the [rbmm/SC](https://github.com) repository and are provided primarily as a code demonstration:
-* [FcLoad](https://github.com) — Main GUI utility.
-* [RtlFc](https://github.com) — In-memory C++ shellcode for `RtlQueryFeatureConfiguration` hooking.
+All source files are available in the [rbmm/SC](https://github.com/rbmm/SC) repository and are provided primarily as a code demonstration:
+* [FcLoad](https://github.com/rbmm/SC/FcLoad) — Main GUI utility.
+* [RtlFc](https://github.com/rbmm/SC/RtlFc) — In-memory C++ shellcode for `RtlQueryFeatureConfiguration` hooking.
 
 ## Feature Inventory
 To map numeric feature IDs to their symbolic names, the utility uses two sources in the following priority order:
